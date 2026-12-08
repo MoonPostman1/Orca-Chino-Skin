@@ -1,0 +1,28 @@
+{
+  "manifestVersion": 2,
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/v1.4.291/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "id": "cream-mist-blue",
+  "name": "奶油雾蓝",
+  "version": "0.1.0",
+  "description": "奶油雾蓝浅色界面与同步的低眩光终端调色板。",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "cream-mist-blue",
+        "title": "奶油雾蓝",
+        "path": "themes/light.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "cream-mist-blue",
+        "title": "奶油雾蓝",
+        "path": "terminal/light.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+/build/
+.DS_Store
+*.DS_Store
+.env
+.env.*
+.netrc
+*.pem
+*.key
+*.p12
+*.pfx

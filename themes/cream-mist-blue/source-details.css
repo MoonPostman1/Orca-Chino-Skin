@@ -1,0 +1,56 @@
+/* Orca renderer source only. Enable the root attribute for this app theme. */
+:root[data-cream-mist-blue],
+:root[data-cream-mist-blue] .native-chat-appearance {
+  --destructive: #B84259;
+  --destructive-foreground: #FFFFFF;
+  --status-success: #2B7A62;
+  --status-success-background: #E8F6F1;
+  --status-success-border: #D4DFEF;
+  --status-warning: #8E5B1C;
+  --status-warning-text: #8E5B1C;
+  --status-warning-foreground: #8E5B1C;
+  --status-warning-background: #FDF4E6;
+  --status-warning-border: #A66E24;
+  --chat-warning: #8E5B1C;
+}
+
+:root[data-cream-mist-blue] :is([data-native-chat-root], .native-chat-appearance) {
+  --chat-composer-surface: #FFFFFF;
+  --chat-composer-border: #D4DFEF;
+  --chat-user-border: #D4DFEF;
+}
+
+:root[data-cream-mist-blue] :is(.native-chat-composer-card, [data-slot='popover-content']) {
+  box-shadow: 0 1px 3px rgba(38, 49, 74, 0.05);
+  border: 1px solid #D4DFEF;
+  border-radius: 8px;
+}
+
+:root[data-cream-mist-blue] :is(button[data-slot='button'], input[data-slot='input'], .bg-chat-user-surface) {
+  border-radius: 7px;
+}
+
+:root[data-cream-mist-blue] .native-chat-markdown table {
+  border-collapse: collapse;
+}
+
+:root[data-cream-mist-blue] .native-chat-markdown :is(th, td) {
+  border: 1px solid #D4DFEF;
+}
+
+:root[data-cream-mist-blue] .native-chat-markdown th {
+  background-color: #EEF3FB;
+  color: #26314A;
+  font-weight: 600;
+}
+
+:root[data-cream-mist-blue] :is(.bg-destructive\/10, [data-theme-tone='error']) {
+  background-color: #FBEBEF;
+  border: 1px solid #F0C6CF;
+  color: #B84259;
+}
+
+:root[data-cream-mist-blue] [data-theme-tone='running'] {
+  background-color: #E8F6F1;
+  color: #2B7A62;
+}
